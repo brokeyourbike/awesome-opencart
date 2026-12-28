@@ -24,6 +24,7 @@ A curated list of awesome Opencart extensions, modules and themes
 - [disable-templates-from-db](https://github.com/brokeyourbike/disable-templates-from-db-opencart) - Disable loading templates from database, to improve loading speed.
 - [blokbay-crypto-payments](https://github.com/blokbay/opencart-crypto-payments) - Payment extension for OpenCart 3 and 4 that accepts USDT, USDC, ETH and BTC, paid directly to the merchant's own wallet.
 - [kriatiz-opencart-audit](https://github.com/Gunner91/kriatiz-opencart-audit) - Free read-only malware, hack and SEO scanner for OpenCart and ocStore 2.3/3.x: core file checksums, web shells, database injections, checkout skimmers.
+- [ocaudit-extension](https://github.com/ocaudit/ocaudit-extension) - Free OpenCart Admin checks for configuration file permissions, storage placement and installed modifications on 1.5.6, 2.3, 3.0 and 4.x.
 
 ### Github Actions
 
